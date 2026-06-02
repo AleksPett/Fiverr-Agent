@@ -1,7 +1,0 @@
-[build]
-builder = "nixpacks"
-
-[deploy]
-startCommand = "python src/agent.py"
-restartPolicyType = "on_failure"
-restartPolicyMaxRetries = 5
